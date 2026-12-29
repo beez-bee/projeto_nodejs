@@ -1,0 +1,27 @@
+POST http://localhost:3332/criarVideos
+Content-Type: application/json
+
+{
+  "title": "Vídeo 01",
+  "description": "Uma descrição do vídeo...",
+  "duration": 180
+}
+
+###
+
+GET http://localhost:3332/videos
+
+###
+
+PUT http://localhost:3332/videos/a9a683b9-a69d-4f16-82a0-0667c5b6b066
+Content-Type: application/json
+
+{
+  "title": "Vídeos 02",
+  "description": "Uma descrição do vídeo...",
+  "duration": 120
+}
+
+###
+
+DELETE http://localhost:3332/videos/a9a683b9-a69d-4f16-82a0-0667c5b6b066
